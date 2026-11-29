@@ -1,7 +1,7 @@
 {
   "league": "br-serie-a",
   "season": 2026,
-  "fetchedAt": "2026-11-29T17:39:38.919718+00:00",
+  "fetchedAt": "2026-11-29T23:57:50.170741+00:00",
   "sourceUrl": "https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2026_-_S%C3%A9rie_A",
   "license": "CC BY-SA 4.0",
   "teams": [
@@ -18,13 +18,13 @@
         "goalsAgainst": 14
       },
       "away": {
-        "played": 18,
-        "points": 35,
+        "played": 19,
+        "points": 36,
         "wins": 10,
-        "draws": 5,
+        "draws": 6,
         "losses": 3,
-        "goalsFor": 37,
-        "goalsAgainst": 17
+        "goalsFor": 39,
+        "goalsAgainst": 19
       }
     },
     {
@@ -106,13 +106,13 @@
         "goalsAgainst": 20
       },
       "away": {
-        "played": 18,
+        "played": 19,
         "points": 22,
         "wins": 6,
         "draws": 4,
-        "losses": 8,
+        "losses": 9,
         "goalsFor": 24,
-        "goalsAgainst": 27
+        "goalsAgainst": 30
       }
     },
     {
@@ -135,6 +135,28 @@
         "losses": 6,
         "goalsFor": 26,
         "goalsAgainst": 27
+      }
+    },
+    {
+      "id": 128,
+      "name": "Santos",
+      "home": {
+        "played": 18,
+        "points": 25,
+        "wins": 6,
+        "draws": 7,
+        "losses": 5,
+        "goalsFor": 23,
+        "goalsAgainst": 23
+      },
+      "away": {
+        "played": 19,
+        "points": 28,
+        "wins": 8,
+        "draws": 4,
+        "losses": 7,
+        "goalsFor": 31,
+        "goalsAgainst": 30
       }
     },
     {
@@ -172,35 +194,13 @@
         "goalsAgainst": 18
       },
       "away": {
-        "played": 18,
+        "played": 19,
         "points": 17,
         "wins": 4,
         "draws": 5,
-        "losses": 9,
+        "losses": 10,
         "goalsFor": 16,
-        "goalsAgainst": 23
-      }
-    },
-    {
-      "id": 128,
-      "name": "Santos",
-      "home": {
-        "played": 18,
-        "points": 25,
-        "wins": 6,
-        "draws": 7,
-        "losses": 5,
-        "goalsFor": 23,
-        "goalsAgainst": 23
-      },
-      "away": {
-        "played": 18,
-        "points": 25,
-        "wins": 7,
-        "draws": 4,
-        "losses": 7,
-        "goalsFor": 28,
-        "goalsAgainst": 28
+        "goalsAgainst": 24
       }
     },
     {
@@ -251,13 +251,13 @@
       "id": 147,
       "name": "Coritiba",
       "home": {
-        "played": 18,
-        "points": 23,
+        "played": 19,
+        "points": 24,
         "wins": 6,
-        "draws": 5,
+        "draws": 6,
         "losses": 7,
-        "goalsFor": 22,
-        "goalsAgainst": 22
+        "goalsFor": 24,
+        "goalsAgainst": 24
       },
       "away": {
         "played": 18,
@@ -273,13 +273,13 @@
       "id": 136,
       "name": "Vitória",
       "home": {
-        "played": 18,
+        "played": 19,
         "points": 35,
         "wins": 11,
         "draws": 2,
-        "losses": 5,
-        "goalsFor": 25,
-        "goalsAgainst": 17
+        "losses": 6,
+        "goalsFor": 27,
+        "goalsAgainst": 20
       },
       "away": {
         "played": 18,
@@ -289,6 +289,50 @@
         "losses": 11,
         "goalsFor": 17,
         "goalsAgainst": 37
+      }
+    },
+    {
+      "id": 131,
+      "name": "Corinthians",
+      "home": {
+        "played": 19,
+        "points": 28,
+        "wins": 8,
+        "draws": 4,
+        "losses": 7,
+        "goalsFor": 25,
+        "goalsAgainst": 18
+      },
+      "away": {
+        "played": 18,
+        "points": 16,
+        "wins": 3,
+        "draws": 7,
+        "losses": 8,
+        "goalsFor": 19,
+        "goalsAgainst": 26
+      }
+    },
+    {
+      "id": 7848,
+      "name": "Mirassol",
+      "home": {
+        "played": 19,
+        "points": 31,
+        "wins": 8,
+        "draws": 7,
+        "losses": 4,
+        "goalsFor": 27,
+        "goalsAgainst": 22
+      },
+      "away": {
+        "played": 18,
+        "points": 13,
+        "wins": 3,
+        "draws": 4,
+        "losses": 11,
+        "goalsFor": 15,
+        "goalsAgainst": 27
       }
     },
     {
@@ -314,25 +358,25 @@
       }
     },
     {
-      "id": 131,
-      "name": "Corinthians",
+      "id": 119,
+      "name": "Internacional",
       "home": {
-        "played": 18,
-        "points": 25,
+        "played": 19,
+        "points": 26,
         "wins": 7,
-        "draws": 4,
+        "draws": 5,
         "losses": 7,
-        "goalsFor": 22,
-        "goalsAgainst": 17
+        "goalsFor": 25,
+        "goalsAgainst": 22
       },
       "away": {
         "played": 18,
-        "points": 16,
+        "points": 15,
         "wins": 3,
-        "draws": 7,
-        "losses": 8,
-        "goalsFor": 19,
-        "goalsAgainst": 26
+        "draws": 6,
+        "losses": 9,
+        "goalsFor": 17,
+        "goalsAgainst": 27
       }
     },
     {
@@ -348,57 +392,13 @@
         "goalsAgainst": 21
       },
       "away": {
-        "played": 18,
+        "played": 19,
         "points": 11,
         "wins": 2,
         "draws": 5,
-        "losses": 11,
-        "goalsFor": 13,
-        "goalsAgainst": 26
-      }
-    },
-    {
-      "id": 7848,
-      "name": "Mirassol",
-      "home": {
-        "played": 18,
-        "points": 28,
-        "wins": 7,
-        "draws": 7,
-        "losses": 4,
-        "goalsFor": 24,
-        "goalsAgainst": 22
-      },
-      "away": {
-        "played": 18,
-        "points": 13,
-        "wins": 3,
-        "draws": 4,
-        "losses": 11,
-        "goalsFor": 15,
-        "goalsAgainst": 27
-      }
-    },
-    {
-      "id": 119,
-      "name": "Internacional",
-      "home": {
-        "played": 18,
-        "points": 23,
-        "wins": 6,
-        "draws": 5,
-        "losses": 7,
-        "goalsFor": 24,
-        "goalsAgainst": 22
-      },
-      "away": {
-        "played": 18,
-        "points": 15,
-        "wins": 3,
-        "draws": 6,
-        "losses": 9,
-        "goalsFor": 17,
-        "goalsAgainst": 27
+        "losses": 12,
+        "goalsFor": 14,
+        "goalsAgainst": 29
       }
     },
     {

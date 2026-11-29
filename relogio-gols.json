@@ -1,7 +1,7 @@
 {
   "league": "br-serie-a",
   "season": 2026,
-  "fetchedAt": "2026-11-29T17:39:38.919718+00:00",
+  "fetchedAt": "2026-11-29T23:57:50.170741+00:00",
   "sourceUrl": "https://www.espn.com/soccer/league/_/name/bra.1",
   "license": "CC BY-SA 4.0",
   "source": "ESPN + Wikipedia",
@@ -20,7 +20,7 @@
       "id": 127,
       "name": "Flamengo",
       "sourceId": "819",
-      "completed": 36
+      "completed": 37
     },
     {
       "id": 121,
@@ -44,12 +44,18 @@
       "id": 134,
       "name": "Athletico Paranaense",
       "sourceId": "3458",
-      "completed": 36
+      "completed": 37
     },
     {
       "id": 118,
       "name": "Bahia",
       "sourceId": "9967",
+      "completed": 37
+    },
+    {
+      "id": 128,
+      "name": "Santos",
+      "sourceId": "2674",
       "completed": 37
     },
     {
@@ -62,13 +68,7 @@
       "id": 794,
       "name": "Red Bull Bragantino",
       "sourceId": "6079",
-      "completed": 36
-    },
-    {
-      "id": 128,
-      "name": "Santos",
-      "sourceId": "2674",
-      "completed": 36
+      "completed": 37
     },
     {
       "id": 126,
@@ -86,13 +86,25 @@
       "id": 147,
       "name": "Coritiba",
       "sourceId": "3456",
-      "completed": 36
+      "completed": 37
     },
     {
       "id": 136,
       "name": "Vitória",
       "sourceId": "3457",
-      "completed": 36
+      "completed": 37
+    },
+    {
+      "id": 131,
+      "name": "Corinthians",
+      "sourceId": "874",
+      "completed": 37
+    },
+    {
+      "id": 7848,
+      "name": "Mirassol",
+      "sourceId": "9169",
+      "completed": 37
     },
     {
       "id": 120,
@@ -101,28 +113,16 @@
       "completed": 37
     },
     {
-      "id": 131,
-      "name": "Corinthians",
-      "sourceId": "874",
-      "completed": 36
+      "id": 119,
+      "name": "Internacional",
+      "sourceId": "1936",
+      "completed": 37
     },
     {
       "id": 130,
       "name": "Grêmio",
       "sourceId": "6273",
-      "completed": 36
-    },
-    {
-      "id": 7848,
-      "name": "Mirassol",
-      "sourceId": "9169",
-      "completed": 36
-    },
-    {
-      "id": 119,
-      "name": "Internacional",
-      "sourceId": "1936",
-      "completed": 36
+      "completed": 37
     },
     {
       "id": 1198,
@@ -9314,8 +9314,153 @@
       ],
       "firstScorer": 118,
       "firstGoalStatus": "known"
+    },
+    {
+      "id": "401841332",
+      "date": "2026-11-29T19:00Z",
+      "home": 136,
+      "away": 128,
+      "hg": 2,
+      "ag": 3,
+      "goals": [
+        {
+          "team": 128,
+          "minute": "25",
+          "bin": 1
+        },
+        {
+          "team": 136,
+          "minute": "42",
+          "bin": 2
+        },
+        {
+          "team": 128,
+          "minute": "62",
+          "bin": 5
+        },
+        {
+          "team": 128,
+          "minute": "83",
+          "bin": 6
+        },
+        {
+          "team": 136,
+          "minute": "90+4",
+          "bin": 7
+        }
+      ],
+      "firstScorer": 128,
+      "firstGoalStatus": "known"
+    },
+    {
+      "id": "401841333",
+      "date": "2026-11-29T19:00Z",
+      "home": 147,
+      "away": 127,
+      "hg": 2,
+      "ag": 2,
+      "goals": [
+        {
+          "team": 147,
+          "minute": "19",
+          "bin": 1
+        },
+        {
+          "team": 127,
+          "minute": "45+3",
+          "bin": 3
+        },
+        {
+          "team": 127,
+          "minute": "63",
+          "bin": 5
+        },
+        {
+          "team": 147,
+          "minute": "65",
+          "bin": 5
+        }
+      ],
+      "firstScorer": 147,
+      "firstGoalStatus": "known"
+    },
+    {
+      "id": "401841330",
+      "date": "2026-11-29T21:30Z",
+      "home": 7848,
+      "away": 134,
+      "hg": 3,
+      "ag": 0,
+      "goals": [
+        {
+          "team": 7848,
+          "minute": "15",
+          "bin": 0
+        },
+        {
+          "team": 7848,
+          "minute": "23",
+          "bin": 1
+        },
+        {
+          "team": 7848,
+          "minute": "63",
+          "bin": 5
+        }
+      ],
+      "firstScorer": 7848,
+      "firstGoalStatus": "known"
+    },
+    {
+      "id": "401841331",
+      "date": "2026-11-29T21:30Z",
+      "home": 119,
+      "away": 794,
+      "hg": 1,
+      "ag": 0,
+      "goals": [
+        {
+          "team": 119,
+          "minute": "9",
+          "bin": 0
+        }
+      ],
+      "firstScorer": 119,
+      "firstGoalStatus": "known"
+    },
+    {
+      "id": "401841334",
+      "date": "2026-11-29T21:30Z",
+      "home": 131,
+      "away": 130,
+      "hg": 3,
+      "ag": 1,
+      "goals": [
+        {
+          "team": 131,
+          "minute": "9",
+          "bin": 0
+        },
+        {
+          "team": 131,
+          "minute": "14",
+          "bin": 0
+        },
+        {
+          "team": 131,
+          "minute": "17",
+          "bin": 1
+        },
+        {
+          "team": 130,
+          "minute": "45+2",
+          "bin": 3
+        }
+      ],
+      "firstScorer": 131,
+      "firstGoalStatus": "known"
     }
   ],
-  "completedMatches": 364,
+  "completedMatches": 369,
   "excluded": []
 }
