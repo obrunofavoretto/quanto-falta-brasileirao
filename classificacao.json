@@ -1,7 +1,7 @@
 {
   "league": "br-serie-a",
   "season": 2026,
-  "fetchedAt": "2026-11-29T00:26:29.411886+00:00",
+  "fetchedAt": "2026-11-29T08:36:42.651954+00:00",
   "sourceUrl": "https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2026_-_S%C3%A9rie_A",
   "license": "CC BY-SA 4.0",
   "source": "Wikipédia — colaboradores do artigo",
@@ -60,10 +60,10 @@
     {
       "id": 118,
       "name": "Bahia",
-      "points": 54,
-      "played": 36,
-      "goalsFor": 50,
-      "goalsAgainst": 46,
+      "points": 57,
+      "played": 37,
+      "goalsFor": 52,
+      "goalsAgainst": 47,
       "position": 6,
       "sourceId": "9967"
     },
@@ -141,9 +141,9 @@
       "id": 120,
       "name": "Botafogo",
       "points": 43,
-      "played": 36,
-      "goalsFor": 47,
-      "goalsAgainst": 58,
+      "played": 37,
+      "goalsFor": 48,
+      "goalsAgainst": 60,
       "position": 14,
       "sourceId": "6086"
     },

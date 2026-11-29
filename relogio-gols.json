@@ -1,7 +1,7 @@
 {
   "league": "br-serie-a",
   "season": 2026,
-  "fetchedAt": "2026-11-29T00:26:29.411886+00:00",
+  "fetchedAt": "2026-11-29T08:36:42.651954+00:00",
   "sourceUrl": "https://www.espn.com/soccer/league/_/name/bra.1",
   "license": "CC BY-SA 4.0",
   "source": "ESPN + Wikipedia",
@@ -50,7 +50,7 @@
       "id": 118,
       "name": "Bahia",
       "sourceId": "9967",
-      "completed": 36
+      "completed": 37
     },
     {
       "id": 1062,
@@ -98,7 +98,7 @@
       "id": 120,
       "name": "Botafogo",
       "sourceId": "6086",
-      "completed": 36
+      "completed": 37
     },
     {
       "id": 131,
@@ -9287,8 +9287,35 @@
       ],
       "firstScorer": 135,
       "firstGoalStatus": "known"
+    },
+    {
+      "id": "401841336",
+      "date": "2026-11-29T00:00Z",
+      "home": 120,
+      "away": 118,
+      "hg": 1,
+      "ag": 2,
+      "goals": [
+        {
+          "team": 118,
+          "minute": "7",
+          "bin": 0
+        },
+        {
+          "team": 120,
+          "minute": "62",
+          "bin": 5
+        },
+        {
+          "team": 118,
+          "minute": "85",
+          "bin": 6
+        }
+      ],
+      "firstScorer": 118,
+      "firstGoalStatus": "known"
     }
   ],
-  "completedMatches": 363,
+  "completedMatches": 364,
   "excluded": []
 }
