@@ -1,7 +1,7 @@
 {
   "league": "br-serie-a",
   "season": 2026,
-  "fetchedAt": "2026-11-29T23:57:50.170741+00:00",
+  "fetchedAt": "2026-11-30T07:54:48.403938+00:00",
   "sourceUrl": "https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2026_-_S%C3%A9rie_A",
   "license": "CC BY-SA 4.0",
   "teams": [
@@ -163,13 +163,13 @@
       "id": 1062,
       "name": "Atlético Mineiro",
       "home": {
-        "played": 18,
+        "played": 19,
         "points": 36,
         "wins": 10,
         "draws": 6,
-        "losses": 2,
+        "losses": 3,
         "goalsFor": 28,
-        "goalsAgainst": 19
+        "goalsAgainst": 21
       },
       "away": {
         "played": 18,
@@ -204,6 +204,28 @@
       }
     },
     {
+      "id": 133,
+      "name": "Vasco da Gama",
+      "home": {
+        "played": 18,
+        "points": 30,
+        "wins": 9,
+        "draws": 3,
+        "losses": 6,
+        "goalsFor": 27,
+        "goalsAgainst": 25
+      },
+      "away": {
+        "played": 19,
+        "points": 20,
+        "wins": 5,
+        "draws": 5,
+        "losses": 9,
+        "goalsFor": 22,
+        "goalsAgainst": 27
+      }
+    },
+    {
       "id": 126,
       "name": "São Paulo",
       "home": {
@@ -222,28 +244,6 @@
         "draws": 5,
         "losses": 11,
         "goalsFor": 15,
-        "goalsAgainst": 27
-      }
-    },
-    {
-      "id": 133,
-      "name": "Vasco da Gama",
-      "home": {
-        "played": 18,
-        "points": 30,
-        "wins": 9,
-        "draws": 3,
-        "losses": 6,
-        "goalsFor": 27,
-        "goalsAgainst": 25
-      },
-      "away": {
-        "played": 18,
-        "points": 17,
-        "wins": 4,
-        "draws": 5,
-        "losses": 9,
-        "goalsFor": 20,
         "goalsAgainst": 27
       }
     },
@@ -381,7 +381,7 @@
     },
     {
       "id": 130,
-      "name": "Grêmio",
+      "name": "Grêmio[c]",
       "home": {
         "played": 18,
         "points": 30,

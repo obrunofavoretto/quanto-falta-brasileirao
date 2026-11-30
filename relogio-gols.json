@@ -1,7 +1,7 @@
 {
   "league": "br-serie-a",
   "season": 2026,
-  "fetchedAt": "2026-11-29T23:57:50.170741+00:00",
+  "fetchedAt": "2026-11-30T07:54:48.403938+00:00",
   "sourceUrl": "https://www.espn.com/soccer/league/_/name/bra.1",
   "license": "CC BY-SA 4.0",
   "source": "ESPN + Wikipedia",
@@ -62,7 +62,7 @@
       "id": 1062,
       "name": "Atlético Mineiro",
       "sourceId": "7632",
-      "completed": 36
+      "completed": 37
     },
     {
       "id": 794,
@@ -71,16 +71,16 @@
       "completed": 37
     },
     {
+      "id": 133,
+      "name": "Vasco da Gama",
+      "sourceId": "3454",
+      "completed": 37
+    },
+    {
       "id": 126,
       "name": "São Paulo",
       "sourceId": "2026",
       "completed": 37
-    },
-    {
-      "id": 133,
-      "name": "Vasco da Gama",
-      "sourceId": "3454",
-      "completed": 36
     },
     {
       "id": 147,
@@ -120,7 +120,7 @@
     },
     {
       "id": 130,
-      "name": "Grêmio",
+      "name": "Grêmio[c]",
       "sourceId": "6273",
       "completed": 37
     },
@@ -9459,8 +9459,30 @@
       ],
       "firstScorer": 131,
       "firstGoalStatus": "known"
+    },
+    {
+      "id": "401841328",
+      "date": "2026-11-29T22:30Z",
+      "home": 1062,
+      "away": 133,
+      "hg": 0,
+      "ag": 2,
+      "goals": [
+        {
+          "team": 133,
+          "minute": "28",
+          "bin": 1
+        },
+        {
+          "team": 133,
+          "minute": "80",
+          "bin": 6
+        }
+      ],
+      "firstScorer": 133,
+      "firstGoalStatus": "known"
     }
   ],
-  "completedMatches": 369,
+  "completedMatches": 370,
   "excluded": []
 }
