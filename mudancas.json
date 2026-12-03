@@ -1,5 +1,211 @@
 {
   "current": {
+    "date": "2026-12-03",
+    "fetchedAt": "2026-12-03T04:02:18.144300+00:00",
+    "teams": [
+      {
+        "id": 127,
+        "name": "Flamengo",
+        "points": 82,
+        "played": 38,
+        "goalsFor": 76,
+        "goalsAgainst": 33,
+        "position": 1,
+        "sourceId": "819"
+      },
+      {
+        "id": 121,
+        "name": "Palmeiras",
+        "points": 75,
+        "played": 38,
+        "goalsFor": 65,
+        "goalsAgainst": 30,
+        "position": 2,
+        "sourceId": "2029"
+      },
+      {
+        "id": 135,
+        "name": "Cruzeiro",
+        "points": 72,
+        "played": 38,
+        "goalsFor": 63,
+        "goalsAgainst": 52,
+        "position": 3,
+        "sourceId": "2022"
+      },
+      {
+        "id": 124,
+        "name": "Fluminense",
+        "points": 63,
+        "played": 38,
+        "goalsFor": 58,
+        "goalsAgainst": 45,
+        "position": 4,
+        "sourceId": "3445"
+      },
+      {
+        "id": 118,
+        "name": "Bahia",
+        "points": 60,
+        "played": 38,
+        "goalsFor": 54,
+        "goalsAgainst": 48,
+        "position": 5,
+        "sourceId": "9967"
+      },
+      {
+        "id": 134,
+        "name": "Athletico Paranaense",
+        "points": 58,
+        "played": 38,
+        "goalsFor": 57,
+        "goalsAgainst": 51,
+        "position": 6,
+        "sourceId": "3458"
+      },
+      {
+        "id": 128,
+        "name": "Santos",
+        "points": 56,
+        "played": 38,
+        "goalsFor": 58,
+        "goalsAgainst": 53,
+        "position": 7,
+        "sourceId": "2674"
+      },
+      {
+        "id": 794,
+        "name": "Red Bull Bragantino",
+        "points": 53,
+        "played": 38,
+        "goalsFor": 48,
+        "goalsAgainst": 43,
+        "position": 8,
+        "sourceId": "6079"
+      },
+      {
+        "id": 133,
+        "name": "Vasco da Gama",
+        "points": 53,
+        "played": 38,
+        "goalsFor": 52,
+        "goalsAgainst": 52,
+        "position": 9,
+        "sourceId": "3454"
+      },
+      {
+        "id": 1062,
+        "name": "Atlético Mineiro",
+        "points": 52,
+        "played": 38,
+        "goalsFor": 46,
+        "goalsAgainst": 45,
+        "position": 10,
+        "sourceId": "7632"
+      },
+      {
+        "id": 126,
+        "name": "São Paulo",
+        "points": 49,
+        "played": 38,
+        "goalsFor": 44,
+        "goalsAgainst": 43,
+        "position": 11,
+        "sourceId": "2026"
+      },
+      {
+        "id": 131,
+        "name": "Corinthians",
+        "points": 47,
+        "played": 38,
+        "goalsFor": 47,
+        "goalsAgainst": 44,
+        "position": 12,
+        "sourceId": "874"
+      },
+      {
+        "id": 147,
+        "name": "Coritiba",
+        "points": 47,
+        "played": 38,
+        "goalsFor": 44,
+        "goalsAgainst": 55,
+        "position": 13,
+        "sourceId": "3456"
+      },
+      {
+        "id": 136,
+        "name": "Vitória",
+        "points": 44,
+        "played": 38,
+        "goalsFor": 44,
+        "goalsAgainst": 60,
+        "position": 14,
+        "sourceId": "3457"
+      },
+      {
+        "id": 7848,
+        "name": "Mirassol",
+        "points": 44,
+        "played": 38,
+        "goalsFor": 42,
+        "goalsAgainst": 50,
+        "position": 15,
+        "sourceId": "9169"
+      },
+      {
+        "id": 130,
+        "name": "Grêmio",
+        "points": 44,
+        "played": 38,
+        "goalsFor": 42,
+        "goalsAgainst": 50,
+        "position": 16,
+        "sourceId": "6273"
+      },
+      {
+        "id": 120,
+        "name": "Botafogo",
+        "points": 43,
+        "played": 38,
+        "goalsFor": 48,
+        "goalsAgainst": 64,
+        "position": 17,
+        "sourceId": "6086"
+      },
+      {
+        "id": 119,
+        "name": "Internacional",
+        "points": 41,
+        "played": 38,
+        "goalsFor": 44,
+        "goalsAgainst": 52,
+        "position": 18,
+        "sourceId": "1936"
+      },
+      {
+        "id": 1198,
+        "name": "Remo",
+        "points": 32,
+        "played": 38,
+        "goalsFor": 42,
+        "goalsAgainst": 67,
+        "position": 19,
+        "sourceId": "4936"
+      },
+      {
+        "id": 132,
+        "name": "Chapecoense",
+        "points": 25,
+        "played": 38,
+        "goalsFor": 37,
+        "goalsAgainst": 74,
+        "position": 20,
+        "sourceId": "9318"
+      }
+    ]
+  },
+  "before": {
     "date": "2026-12-02",
     "fetchedAt": "2026-12-02T08:46:09.394054+00:00",
     "teams": [
@@ -176,212 +382,6 @@
       {
         "id": 130,
         "name": "Grêmio[c]",
-        "points": 41,
-        "played": 37,
-        "goalsFor": 41,
-        "goalsAgainst": 50,
-        "position": 18,
-        "sourceId": "6273"
-      },
-      {
-        "id": 1198,
-        "name": "Remo",
-        "points": 32,
-        "played": 37,
-        "goalsFor": 42,
-        "goalsAgainst": 64,
-        "position": 19,
-        "sourceId": "4936"
-      },
-      {
-        "id": 132,
-        "name": "Chapecoense",
-        "points": 24,
-        "played": 37,
-        "goalsFor": 37,
-        "goalsAgainst": 74,
-        "position": 20,
-        "sourceId": "9318"
-      }
-    ]
-  },
-  "before": {
-    "date": "2026-11-29",
-    "fetchedAt": "2026-11-29T23:57:50.170741+00:00",
-    "teams": [
-      {
-        "id": 127,
-        "name": "Flamengo",
-        "points": 81,
-        "played": 37,
-        "goalsFor": 76,
-        "goalsAgainst": 33,
-        "position": 1,
-        "sourceId": "819"
-      },
-      {
-        "id": 121,
-        "name": "Palmeiras",
-        "points": 74,
-        "played": 37,
-        "goalsFor": 64,
-        "goalsAgainst": 29,
-        "position": 2,
-        "sourceId": "2029"
-      },
-      {
-        "id": 135,
-        "name": "Cruzeiro",
-        "points": 69,
-        "played": 37,
-        "goalsFor": 60,
-        "goalsAgainst": 50,
-        "position": 3,
-        "sourceId": "2022"
-      },
-      {
-        "id": 124,
-        "name": "Fluminense",
-        "points": 63,
-        "played": 37,
-        "goalsFor": 57,
-        "goalsAgainst": 43,
-        "position": 4,
-        "sourceId": "3445"
-      },
-      {
-        "id": 134,
-        "name": "Athletico Paranaense",
-        "points": 57,
-        "played": 37,
-        "goalsFor": 56,
-        "goalsAgainst": 50,
-        "position": 5,
-        "sourceId": "3458"
-      },
-      {
-        "id": 118,
-        "name": "Bahia",
-        "points": 57,
-        "played": 37,
-        "goalsFor": 52,
-        "goalsAgainst": 47,
-        "position": 6,
-        "sourceId": "9967"
-      },
-      {
-        "id": 128,
-        "name": "Santos",
-        "points": 53,
-        "played": 37,
-        "goalsFor": 54,
-        "goalsAgainst": 53,
-        "position": 7,
-        "sourceId": "2674"
-      },
-      {
-        "id": 1062,
-        "name": "Atlético Mineiro",
-        "points": 52,
-        "played": 36,
-        "goalsFor": 45,
-        "goalsAgainst": 41,
-        "position": 8,
-        "sourceId": "7632"
-      },
-      {
-        "id": 794,
-        "name": "Red Bull Bragantino",
-        "points": 50,
-        "played": 37,
-        "goalsFor": 46,
-        "goalsAgainst": 42,
-        "position": 9,
-        "sourceId": "6079"
-      },
-      {
-        "id": 126,
-        "name": "São Paulo",
-        "points": 48,
-        "played": 37,
-        "goalsFor": 43,
-        "goalsAgainst": 42,
-        "position": 10,
-        "sourceId": "2026"
-      },
-      {
-        "id": 133,
-        "name": "Vasco da Gama",
-        "points": 47,
-        "played": 36,
-        "goalsFor": 47,
-        "goalsAgainst": 52,
-        "position": 11,
-        "sourceId": "3454"
-      },
-      {
-        "id": 147,
-        "name": "Coritiba",
-        "points": 46,
-        "played": 37,
-        "goalsFor": 43,
-        "goalsAgainst": 54,
-        "position": 12,
-        "sourceId": "3456"
-      },
-      {
-        "id": 136,
-        "name": "Vitória",
-        "points": 44,
-        "played": 37,
-        "goalsFor": 44,
-        "goalsAgainst": 57,
-        "position": 13,
-        "sourceId": "3457"
-      },
-      {
-        "id": 131,
-        "name": "Corinthians",
-        "points": 44,
-        "played": 37,
-        "goalsFor": 44,
-        "goalsAgainst": 44,
-        "position": 14,
-        "sourceId": "874"
-      },
-      {
-        "id": 7848,
-        "name": "Mirassol",
-        "points": 44,
-        "played": 37,
-        "goalsFor": 42,
-        "goalsAgainst": 49,
-        "position": 15,
-        "sourceId": "9169"
-      },
-      {
-        "id": 120,
-        "name": "Botafogo",
-        "points": 43,
-        "played": 37,
-        "goalsFor": 48,
-        "goalsAgainst": 60,
-        "position": 16,
-        "sourceId": "6086"
-      },
-      {
-        "id": 119,
-        "name": "Internacional",
-        "points": 41,
-        "played": 37,
-        "goalsFor": 42,
-        "goalsAgainst": 49,
-        "position": 17,
-        "sourceId": "1936"
-      },
-      {
-        "id": 130,
-        "name": "Grêmio",
         "points": 41,
         "played": 37,
         "goalsFor": 41,
@@ -6989,6 +6989,212 @@
         {
           "id": 130,
           "name": "Grêmio",
+          "points": 41,
+          "played": 37,
+          "goalsFor": 41,
+          "goalsAgainst": 50,
+          "position": 18,
+          "sourceId": "6273"
+        },
+        {
+          "id": 1198,
+          "name": "Remo",
+          "points": 32,
+          "played": 37,
+          "goalsFor": 42,
+          "goalsAgainst": 64,
+          "position": 19,
+          "sourceId": "4936"
+        },
+        {
+          "id": 132,
+          "name": "Chapecoense",
+          "points": 24,
+          "played": 37,
+          "goalsFor": 37,
+          "goalsAgainst": 74,
+          "position": 20,
+          "sourceId": "9318"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "fetchedAt": "2026-12-02T08:46:09.394054+00:00",
+      "teams": [
+        {
+          "id": 127,
+          "name": "Flamengo",
+          "points": 81,
+          "played": 37,
+          "goalsFor": 76,
+          "goalsAgainst": 33,
+          "position": 1,
+          "sourceId": "819"
+        },
+        {
+          "id": 121,
+          "name": "Palmeiras",
+          "points": 74,
+          "played": 37,
+          "goalsFor": 64,
+          "goalsAgainst": 29,
+          "position": 2,
+          "sourceId": "2029"
+        },
+        {
+          "id": 135,
+          "name": "Cruzeiro",
+          "points": 69,
+          "played": 37,
+          "goalsFor": 60,
+          "goalsAgainst": 50,
+          "position": 3,
+          "sourceId": "2022"
+        },
+        {
+          "id": 124,
+          "name": "Fluminense",
+          "points": 63,
+          "played": 37,
+          "goalsFor": 57,
+          "goalsAgainst": 43,
+          "position": 4,
+          "sourceId": "3445"
+        },
+        {
+          "id": 134,
+          "name": "Athletico Paranaense",
+          "points": 57,
+          "played": 37,
+          "goalsFor": 56,
+          "goalsAgainst": 50,
+          "position": 5,
+          "sourceId": "3458"
+        },
+        {
+          "id": 118,
+          "name": "Bahia",
+          "points": 57,
+          "played": 37,
+          "goalsFor": 52,
+          "goalsAgainst": 47,
+          "position": 6,
+          "sourceId": "9967"
+        },
+        {
+          "id": 128,
+          "name": "Santos",
+          "points": 53,
+          "played": 37,
+          "goalsFor": 54,
+          "goalsAgainst": 53,
+          "position": 7,
+          "sourceId": "2674"
+        },
+        {
+          "id": 1062,
+          "name": "Atlético Mineiro",
+          "points": 52,
+          "played": 37,
+          "goalsFor": 45,
+          "goalsAgainst": 43,
+          "position": 8,
+          "sourceId": "7632"
+        },
+        {
+          "id": 794,
+          "name": "Red Bull Bragantino",
+          "points": 50,
+          "played": 37,
+          "goalsFor": 46,
+          "goalsAgainst": 42,
+          "position": 9,
+          "sourceId": "6079"
+        },
+        {
+          "id": 133,
+          "name": "Vasco da Gama",
+          "points": 50,
+          "played": 37,
+          "goalsFor": 49,
+          "goalsAgainst": 52,
+          "position": 10,
+          "sourceId": "3454"
+        },
+        {
+          "id": 126,
+          "name": "São Paulo",
+          "points": 48,
+          "played": 37,
+          "goalsFor": 43,
+          "goalsAgainst": 42,
+          "position": 11,
+          "sourceId": "2026"
+        },
+        {
+          "id": 147,
+          "name": "Coritiba",
+          "points": 46,
+          "played": 37,
+          "goalsFor": 43,
+          "goalsAgainst": 54,
+          "position": 12,
+          "sourceId": "3456"
+        },
+        {
+          "id": 136,
+          "name": "Vitória",
+          "points": 44,
+          "played": 37,
+          "goalsFor": 44,
+          "goalsAgainst": 57,
+          "position": 13,
+          "sourceId": "3457"
+        },
+        {
+          "id": 131,
+          "name": "Corinthians",
+          "points": 44,
+          "played": 37,
+          "goalsFor": 44,
+          "goalsAgainst": 44,
+          "position": 14,
+          "sourceId": "874"
+        },
+        {
+          "id": 7848,
+          "name": "Mirassol",
+          "points": 44,
+          "played": 37,
+          "goalsFor": 42,
+          "goalsAgainst": 49,
+          "position": 15,
+          "sourceId": "9169"
+        },
+        {
+          "id": 120,
+          "name": "Botafogo",
+          "points": 43,
+          "played": 37,
+          "goalsFor": 48,
+          "goalsAgainst": 60,
+          "position": 16,
+          "sourceId": "6086"
+        },
+        {
+          "id": 119,
+          "name": "Internacional",
+          "points": 41,
+          "played": 37,
+          "goalsFor": 42,
+          "goalsAgainst": 49,
+          "position": 17,
+          "sourceId": "1936"
+        },
+        {
+          "id": 130,
+          "name": "Grêmio[c]",
           "points": 41,
           "played": 37,
           "goalsFor": 41,
